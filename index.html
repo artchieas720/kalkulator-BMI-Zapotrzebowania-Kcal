@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator BMI i Kalorii</title>
+    <link rel="stylesheet" href="css.css">
+
+</head>
+<body>
+    <div class="parent">
+<div class="div1"><h1>Kalkulator zapotrzebowanie Kcal oraz BMI</h1> </div>
+<div class="div2"> 
+
+<div class="calculator-box">
+
+
+    <div class="form-group">
+        <label for="weight">Waga (kg)</label>
+        <input type="number" id="weight" placeholder="np. 80">
+    </div>
+
+    <div class="form-group">
+        <label for="height">Wzrost (cm)</label>
+        <input type="number" id="height" placeholder="np. 180">
+    </div>
+
+    <div class="form-group">
+        <label for="age">Wiek</label>
+        <input type="number" id="age" placeholder="np. 22">
+    </div>
+
+    <div class="form-group">
+        <label>Płeć</label>
+        <div class="radio-group">
+            <label><input type="radio" name="gender" value="male" checked> Mężczyzna</label>
+            <label><input type="radio" name="gender" value="female"> Kobieta</label>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label for="activity">Poziom aktywności</label>
+        <select id="activity">
+            <option value="1.2">Brak aktywności </option>
+            <option value="1.375">Lekka aktywność </option>
+            <option value="1.55">Średnia aktywność </option>
+            <option value="1.725">Wysoka aktywność</option>
+            <option value="1.9">Bardzo wysoka aktywność</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+    <label for="method">Metoda obliczeń</label>
+    <select id="method">
+        <option value="mifflin">Mifflin-St Jeor (rekomendowana)</option>
+        <option value="harris">Harris-Benedict</option>
+    </select>
+</div>
+
+<div class="form-group">
+    <label>Cel</label>
+    <div class="radio-group">
+        <label><input type="radio" name="goal" value="maintain" checked> Utrzymanie</label>
+        <label><input type="radio" name="goal" value="cut"> Redukcja</label>
+        <label><input type="radio" name="goal" value="bulk"> Masa</label>
+    </div>
+</div>
+    <br><br>
+
+    <button id="calcBtn" class="btn">Oblicz</button>
+
+    <h3>Wyniki:</h3>
+    <div id="results">
+    </div>
+
+</div>
+
+
+</div>
+<div class="div3">Wykonał: Artur Szczepaniak</div>
+<div class="div4">  <div id="activityDetails" class="info-box">
+    </div>
+
+     
+
+<div class="search">
+    <div class="food-search">
+  <h3>Sprawdź kalorie produktu (na 100g)</h3>
+
+  <input id="foodInput" placeholder="np. rice, chicken, apple">
+  <button id="foodBtn">Szukaj</button>
+
+  <div id="foodResult"></div>
+</div>
+</div>
+
+ </div>
+</div>
+</body>
+</html>
+
+
+
+<script type="module" src="./js/main.js"></script>
